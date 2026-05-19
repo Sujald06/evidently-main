@@ -1,235 +1,307 @@
-<h1 align="center">Evidently</h1>
+<div align="center">
 
-<p align="center"><b>An open-source framework to evaluate, test and monitor ML and LLM-powered systems.</b></p>
+# 🚀 Evidently — ML & LLM Evaluation Framework
 
-<p align="center">
-<a href="https://pepy.tech/project/evidently" target="_blank"><img src="https://pepy.tech/badge/evidently" alt="PyPi Downloads"></a>
-<a href="https://github.com/evidentlyai/evidently/blob/main/LICENSE" target="_blank"><img src="https://img.shields.io/github/license/evidentlyai/evidently" alt="License"></a>
-<a href="https://pypi.org/project/evidently/" target="_blank"><img src="https://img.shields.io/pypi/v/evidently" alt="PyPi"></a>
+### Open-Source Framework for Evaluating, Testing & Monitoring AI Systems
+
+Monitor machine learning models, LLM applications, RAG pipelines, and production AI workflows with advanced evaluation and observability tools.
+
+---
 
 ![Evidently](/images/gh_header.png)
 
-</p>
-<p align="center">
-  <a href="https://docs.evidentlyai.com">Documentation</a>
-  |
-  <a href="https://evidentlyai.github.io/evidently/api-reference">API Reference</a>
-  |
-  <a href="https://discord.gg/xZjKRaNp8b">Discord Community</a>
-  |
-  <a href="https://evidentlyai.com/blog">Blog</a>
-  |
-  <a href="https://twitter.com/EvidentlyAI">Twitter</a>
-  |
-  <a href="https://www.evidentlyai.com/register">Evidently Cloud</a>
-</p>
+[![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge\&logo=python)]()
+[![Framework](https://img.shields.io/badge/Framework-Evidently-black?style=for-the-badge)]()
+[![Monitoring](https://img.shields.io/badge/AI-Monitoring-green?style=for-the-badge)]()
+[![License](https://img.shields.io/badge/License-Apache_2.0-orange?style=for-the-badge)]()
 
-# :bar_chart: What is Evidently?
+</div>
 
-Evidently is an open-source Python library to evaluate, test, and monitor ML and LLM systems—from experiments to production.
+---
 
-* 🔡 Works with tabular and text data.
-* ✨ Supports evals for predictive and generative tasks, from classification to RAG.
-* 📚 100+ built-in metrics from data drift detection to LLM judges.
-* 🛠️ Python interface for custom metrics.
-* 🚦 Both offline evals and live monitoring.
-* 💻 Open architecture: easily export data and integrate with existing tools.
+# 📌 Overview
 
-Evidently is very modular. You can start with one-off evaluations or host a full monitoring service.
+Evidently is a comprehensive open-source framework designed for evaluating, testing, and monitoring Machine Learning and Large Language Model (LLM) applications.
 
-## 1. Reports and Test Suites
+The framework supports both predictive and generative AI systems, enabling developers and organizations to analyze model performance, detect data drift, evaluate RAG pipelines, monitor production systems, and build reliable AI evaluation workflows.
 
-**Reports** compute and summarize various data, ML and LLM quality evals.
-* Start with Presets and built-in metrics or customize.
-* Best for experiments, exploratory analysis and debugging.
-* View interactive Reports in Python or export as JSON, Python dictionary, HTML, or view in monitoring UI.
+With support for offline evaluation, real-time monitoring, and interactive dashboards, Evidently provides production-ready observability for modern AI systems.
 
-Turn any Report into a **Test Suite** by adding pass/fail conditions.
-* Best for regression testing, CI/CD checks, or data validation.
-* Zero setup option: auto-generate test conditions from the reference dataset.
-* Simple syntax to set test conditions as `gt` (greater than), `lt` (less than), etc.
+---
 
-| Reports |
-|--|
-|![Report example](https://github.com/evidentlyai/docs/blob/eb1630cdd80d31d55921ff4d34fc7b5e6e9c9f90/images/concepts/report_test_preview.gif)|
+# ✨ Core Features
 
-## 2. Monitoring Dashboard
+* 📊 ML & LLM Evaluation Framework
+* 🔍 Data Drift & Distribution Monitoring
+* 🧠 LLM Evaluation & RAG Analysis
+* 🚦 Automated Test Suites & Validation
+* 📈 Real-Time Monitoring Dashboards
+* ⚡ Offline & Production Monitoring Support
+* 📚 100+ Built-In Evaluation Metrics
+* 🛠️ Custom Metric & Test Development
+* 🔗 Flexible Integration Architecture
+* 🚀 Enterprise-Ready AI Observability
 
-**Monitoring UI** service helps visualize metrics and test results over time.
+---
 
-You can choose:
-* Self-host the open-source version. [Live demo](https://demo.evidentlyai.com).
-* Sign up for [Evidently Cloud](https://www.evidentlyai.com/register) (Recommended).
+# 🏗️ Tech Stack
 
-Evidently Cloud offers a generous free tier and extra features like dataset and user management, alerting, and no-code evals. [Compare OSS vs Cloud](https://docs.evidentlyai.com/faq/oss_vs_cloud).
+| Category                 | Technologies             |
+| ------------------------ | ------------------------ |
+| **Programming Language** | Python                   |
+| **Framework**            | Evidently AI             |
+| **Data Processing**      | Pandas, NumPy            |
+| **Machine Learning**     | Scikit-learn             |
+| **LLM Evaluation**       | RAG & LLM Metrics        |
+| **Monitoring**           | Evidently Dashboard      |
+| **Deployment**           | Local & Cloud Monitoring |
 
-| Dashboard |
-|--|
-|![Dashboard example](https://github.com/evidentlyai/docs/blob/eb1630cdd80d31d55921ff4d34fc7b5e6e9c9f90/images/dashboard_llm_tabs.gif)|
+---
 
-# :woman_technologist: Install Evidently
+# 📂 Project Architecture
 
-To install from PyPI:
+```bash id="7f3z8w"
+evidently/
+│
+├── reports/                # Evaluation reports
+├── metrics/                # Built-in metrics
+├── dashboards/             # Monitoring dashboards
+├── test_suites/            # Automated test suites
+├── datasets/               # Dataset handling
+├── integrations/           # External integrations
+├── examples/               # Example implementations
+└── configs/                # Configuration files
+```
 
-```sh
+---
+
+# 🚦 Supported Evaluation Capabilities
+
+## 🔡 Text & LLM Evaluations
+
+* Sentiment Analysis
+* Toxicity Detection
+* Text Similarity
+* Hallucination Detection
+* Summarization Evaluation
+* Semantic Relevance
+* Retrieval Quality Analysis
+
+---
+
+## 📊 Data Quality Monitoring
+
+* Missing Values Detection
+* Duplicate Detection
+* Data Validation Rules
+* Correlation Analysis
+* Distribution Monitoring
+
+---
+
+## 📈 Machine Learning Metrics
+
+### Classification Metrics
+
+* Accuracy
+* Precision
+* Recall
+* ROC-AUC
+* Confusion Matrix
+
+### Regression Metrics
+
+* MAE
+* RMSE
+* Error Distribution
+* Prediction Bias Analysis
+
+---
+
+## 🔍 Drift Detection
+
+* Feature Drift Monitoring
+* Target Drift Detection
+* Statistical Distribution Analysis
+* PSI-Based Drift Detection
+
+---
+
+# ⚙️ Installation & Setup
+
+## 1️⃣ Clone the Repository
+
+```bash id="2x9hwm"
+git clone https://github.com/Sujald06/evidently.git
+cd evidently
+```
+
+---
+
+## 2️⃣ Create Virtual Environment
+
+```bash id="95y6lc"
+python -m venv venv
+```
+
+### Windows
+
+```bash id="hr8mx1"
+venv\Scripts\activate
+```
+
+### macOS / Linux
+
+```bash id="lwhl79"
+source venv/bin/activate
+```
+
+---
+
+## 3️⃣ Install Dependencies
+
+```bash id="rn0l9n"
 pip install evidently
 ```
-To install Evidently using the Conda installer, run:
 
-```sh
-conda install -c conda-forge evidently
-```
+---
 
-# :arrow_forward: Getting started
+# 🚀 Quick Start
 
-## Reports
+## Example — LLM Evaluation
 
-### LLM evals
-
-> This is a simple Hello World. Check the Tutorials for more: [LLM evaluation](https://docs.evidentlyai.com/quickstart_llm).
-
-Import the necessary components:
-
-```python
+```python id="1g4w4s"
 import pandas as pd
 from evidently import Report
-from evidently import Dataset, DataDefinition
-from evidently.descriptors import Sentiment, TextLength, Contains
 from evidently.presets import TextEvals
-```
 
-Create a toy dataset with questions and answers.
-
-```python
 eval_df = pd.DataFrame([
-    ["What is the capital of Japan?", "The capital of Japan is Tokyo."],
-    ["Who painted the Mona Lisa?", "Leonardo da Vinci."],
-    ["Can you write an essay?", "I'm sorry, but I can't assist with homework."]],
-                       columns=["question", "answer"])
-```
+    ["What is AI?", "Artificial Intelligence is the simulation of human intelligence."]
+], columns=["question", "answer"])
 
-Create an Evidently Dataset object and add `descriptors`: row-level evaluators. We'll check for sentiment of each response, its length and whether it contains words indicative of denial.
-
-```python
-eval_dataset = Dataset.from_pandas(pd.DataFrame(eval_df),
-data_definition=DataDefinition(),
-descriptors=[
-    Sentiment("answer", alias="Sentiment"),
-    TextLength("answer", alias="Length"),
-    Contains("answer", items=['sorry', 'apologize'], mode="any", alias="Denials")
-])
-```
-
-You can view the dataframe with added scores:
-
-```python
-eval_dataset.as_dataframe()
-```
-
-To get a summary Report to see the distribution of scores:
-
-```python
 report = Report([
     TextEvals()
 ])
 
-my_eval = report.run(eval_dataset)
-my_eval
-# my_eval.json()
-# my_eval.dict()
+report.run(eval_df)
 ```
-You can also choose other evaluators, including LLM-as-a-judge and configure pass/fail conditions.
 
-### Data and ML evals
+---
 
-> This is a simple Hello World. Check the Tutorials for more: [Tabular data](https://docs.evidentlyai.com/quickstart_ml).
+## Example — Data Drift Detection
 
-Import the Report, evaluation Preset and toy tabular dataset.
-
-```python
-import pandas as pd
-from sklearn import datasets
-
+```python id="ozl7i2"
 from evidently import Report
 from evidently.presets import DataDriftPreset
 
-iris_data = datasets.load_iris(as_frame=True)
-iris_frame = iris_data.frame
-```
-
-Run the **Data Drift** evaluation preset that will test for shift in column distributions. Take the first 60 rows of the dataframe as "current" data and the following as reference.  Get the output in Jupyter notebook:
-
-```python
 report = Report([
-    DataDriftPreset(method="psi")
-],
-include_tests="True")
-my_eval = report.run(iris_frame.iloc[:60], iris_frame.iloc[60:])
-my_eval
+    DataDriftPreset()
+])
+
+report.run(current_data, reference_data)
 ```
 
-You can also save an HTML file. You'll need to open it from the destination folder.
+---
 
-```python
-my_eval.save_html("file.html")
-```
+# 📊 Monitoring Dashboard
 
-To get the output as JSON or Python dictionary:
-```python
-my_eval.json()
-# my_eval.dict()
-```
-You can choose other Presets, create Reports from individual Metrics and configure pass/fail conditions.
+Launch the Evidently monitoring UI locally:
 
-## Monitoring dashboard
-
-This launches a demo project in the locally hosted Evidently UI. Sign up for [Evidently Cloud](https://docs.evidentlyai.com/docs/setup/cloud) to instantly get a managed version with additional features.
-
-
-if you have [uv](https://docs.astral.sh/uv/) you can run Evidently UI with a single command.
-```shell
-uv run --with evidently evidently ui --demo-projects all
-```
-
-If you haven’t installed `uv`, create a virtual environment using the standard approach.
-```
-pip install virtualenv
-virtualenv venv
-source venv/bin/activate
-```
-
-After installing Evidently (`pip install evidently`), run the Evidently UI with the demo projects:
-```
+```bash id="33zt4g"
 evidently ui --demo-projects all
 ```
 
-Visit **localhost:8000** to access the UI.
+Access the dashboard at:
 
-# 🚦 What can you evaluate?
+```bash id="z73n5f"
+http://localhost:8000
+```
 
-Evidently has 100+ built-in evals. You can also add custom ones.
+---
 
-Here are examples of things you can check:
+# 🔍 Key Functionalities
 
-|                           |                          |
-|:-------------------------:|:------------------------:|
-| **🔡 Text descriptors**   | **📝 LLM outputs**       |
-| Length, sentiment, toxicity, language, special symbols, regular expression matches, etc. | Semantic similarity, retrieval relevance, summarization quality, etc. with model- and LLM-based evals. |
-| **🛢 Data quality**       | **📊 Data distribution drift** |
-| Missing values, duplicates, min-max ranges, new categorical values, correlations, etc. | 20+ statistical tests and distance metrics to compare shifts in data distribution. |
-| **🎯 Classification**     | **📈 Regression**        |
-| Accuracy, precision, recall, ROC AUC, confusion matrix, bias, etc. | MAE, ME, RMSE, error distribution, error normality, error bias, etc. |
-| **🗂 Ranking (inc. RAG)** | **🛒 Recommendations**   |
-| NDCG, MAP, MRR, Hit Rate, etc. | Serendipity, novelty, diversity, popularity bias, etc. |
+* AI System Monitoring
+* Data Drift Detection
+* RAG Pipeline Evaluation
+* LLM Quality Assessment
+* Automated Regression Testing
+* Real-Time Observability
+* Performance Benchmarking
+* Experiment Tracking
 
+---
 
-# :computer: Contributions
-We welcome contributions! Read the [Guide](CONTRIBUTING.md) to learn more.
+# 💡 Real-World Applications
 
-# :books: Documentation
-For more examples, refer to the complete <a href="https://docs.evidentlyai.com">Documentation</a>.
+* AI Monitoring Platforms
+* Production ML Systems
+* Enterprise AI Observability
+* LLM Evaluation Pipelines
+* RAG Performance Analysis
+* Fraud Detection Monitoring
+* Recommendation System Evaluation
+* AI Compliance & Validation
 
-Browse the <a href="https://evidentlyai.github.io/evidently/api-reference">API Reference</a> for detailed API documentation.
+---
 
-# :white_check_mark: Discord Community
-If you want to chat and connect, join our [Discord community](https://discord.gg/xZjKRaNp8b)!
+# 📈 Future Improvements
+
+* ✅ Cloud Deployment Support
+* ✅ Real-Time Alerting System
+* ✅ Multi-Model Evaluation
+* ✅ Advanced RAG Monitoring
+* ✅ Enterprise Dashboard Integration
+* ✅ Automated Evaluation Pipelines
+
+---
+
+# 👨‍💻 Maintained By
+
+## Sujal Deshmukh
+
+AI/ML Enthusiast focused on building scalable AI systems, intelligent monitoring solutions, and production-ready evaluation pipelines.
+
+### 🌐 Portfolio
+
+[Portfolio Website](https://sujaldeshmukh.vercel.app/?utm_source=chatgpt.com)
+
+### 🐙 GitHub
+
+[Sujald06 GitHub](https://github.com/Sujald06?utm_source=chatgpt.com)
+
+### 💼 LinkedIn
+
+[Sujal Deshmukh LinkedIn](https://www.linkedin.com/in/sujal-deshmukh-a93060349/?utm_source=chatgpt.com)
+
+### 📧 Email
+
+[sujaldeshmukhwork@gmail.com](mailto:sujaldeshmukhwork@gmail.com)
+
+---
+
+# 🤝 Contribution
+
+Contributions, issues, and feature requests are welcome.
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push the branch
+5. Open a Pull Request
+
+---
+
+# ⭐ Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
+
+---
+
+# 📜 License
+
+This project is licensed under the Apache 2.0 License.
+
+---
+
+Customized and professionally maintained for portfolio and educational purposes. 
